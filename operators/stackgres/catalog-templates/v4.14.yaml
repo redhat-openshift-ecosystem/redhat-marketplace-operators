@@ -80,6 +80,20 @@ entries:
     - stackgres.v1.19.2
     - stackgres.v1.19.3
     - stackgres.v1.19.4
+  - name: stackgres.v1.19.6
+    replaces: stackgres.v1.18.8
+    skips:
+    - stackgres.v1.19.0-rc1
+    - stackgres.v1.19.0-rc2
+    - stackgres.v1.19.0-rc3
+    - stackgres.v1.19.0-rc4
+    - stackgres.v1.19.0-rc5
+    - stackgres.v1.19.0
+    - stackgres.v1.19.1
+    - stackgres.v1.19.2
+    - stackgres.v1.19.3
+    - stackgres.v1.19.4
+    - stackgres.v1.19.5
   name: candidate
   package: stackgres
   schema: olm.channel
@@ -150,6 +164,19 @@ entries:
     - stackgres.v1.19.2
     - stackgres.v1.19.3
     - stackgres.v1.19.4
+  - name: stackgres.v1.19.6
+    replaces: stackgres.v1.18.8
+    skips:
+    - stackgres.v1.19.0-rc2
+    - stackgres.v1.19.0-rc3
+    - stackgres.v1.19.0-rc4
+    - stackgres.v1.19.0-rc5
+    - stackgres.v1.19.0
+    - stackgres.v1.19.1
+    - stackgres.v1.19.2
+    - stackgres.v1.19.3
+    - stackgres.v1.19.4
+    - stackgres.v1.19.5
   name: fast
   package: stackgres
   schema: olm.channel
@@ -195,6 +222,15 @@ entries:
     - stackgres.v1.19.2
     - stackgres.v1.19.3
     - stackgres.v1.19.4
+  - name: stackgres.v1.19.6
+    replaces: stackgres.v1.18.8
+    skips:
+    - stackgres.v1.19.0
+    - stackgres.v1.19.1
+    - stackgres.v1.19.2
+    - stackgres.v1.19.3
+    - stackgres.v1.19.4
+    - stackgres.v1.19.5
   name: stable
   package: stackgres
   schema: olm.channel
@@ -219,4 +255,7 @@ entries:
 - schema: olm.bundle
   image: 
     registry.connect.redhat.com/ongres/stackgres-1@sha256:c68920ffd62e8823984050b5e86377d6a28808776590467e79cbfb17e9ce546b
+- schema: olm.bundle
+  image: 
+    registry.connect.redhat.com/ongres/stackgres-1@sha256:e6a98bfa41644686f848e9be572adcbffdc348e371a79f55e0f4b5e3e59eb77d
 schema: olm.template.basic

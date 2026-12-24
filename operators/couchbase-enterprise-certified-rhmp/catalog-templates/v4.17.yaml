@@ -95,6 +95,9 @@ entries:
   - name: couchbase-operator.v2.9.4-2
     skipRange: '>=2.2.4-1 <=2.9.3-5'
     replaces: couchbase-operator.v2.9.4-1
+  - name: couchbase-operator.v2.9.4-3
+    skipRange: '>=2.2.4-1 <=2.9.3-5'
+    replaces: couchbase-operator.v2.9.4-2
   name: 2.9.4
   package: couchbase-enterprise-certified-rhmp
   schema: olm.channel
@@ -140,6 +143,9 @@ entries:
   - name: couchbase-operator.v2.9.4-2
     skipRange: '>=2.2.4-1 <=2.9.3-5'
     replaces: couchbase-operator.v2.9.4-1
+  - name: couchbase-operator.v2.9.4-3
+    skipRange: '>=2.2.4-1 <=2.9.3-5'
+    replaces: couchbase-operator.v2.9.4-2
   name: stable
   package: couchbase-enterprise-certified-rhmp
   schema: olm.channel
@@ -182,5 +188,7 @@ entries:
 - image: registry.connect.redhat.com/couchbase/operator-rhmp@sha256:c13aa39314dd3bc1303ed39aea34f861badd3aaeffdbf221dfc032cf68f61d7c
   schema: olm.bundle
 - image: registry.connect.redhat.com/couchbase/operator-rhmp@sha256:6a0de91b7d83e3717a3a56ce39e3ba8057ca7e8171fce76188ffb013db11ce84
+  schema: olm.bundle
+- image: registry.connect.redhat.com/couchbase/operator-rhmp@sha256:303b9a364cae39e3b65c821d348c3e2dcd16c92178c34a3e1cdbe7639a84a654
   schema: olm.bundle
 schema: olm.template.basic
